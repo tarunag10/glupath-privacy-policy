@@ -54,3 +54,11 @@ We may update this privacy policy as the app changes. The effective date above w
 For privacy questions, contact:
 
 tarunag10@gmail.com
+
+## Support
+
+For app support, bug reports, or questions about GluPath, email:
+
+tarunag10@gmail.com
+
+Please include your iOS version, device model, and a short description of the issue so we can investigate quickly.
